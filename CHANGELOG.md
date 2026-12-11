@@ -1,4 +1,16 @@
 
+## 0.14.1 - 2026-12-11
+
+### Documentation
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Accept platform-linked borrowers
+- Build the game-room-api package
+
+
+
 ## 0.14.0 - 2026-11-23
 
 ### Added
